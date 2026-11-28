@@ -1,0 +1,6 @@
+MathTest.Add 1 0.00531692
+MathTest.Subtract 1 0.00330771
+MathTest.Multiply 1 0.00361454
+MathTest.Divide 1 0.00395821
+MathTest.IsPrime 1 0.00321962
+---

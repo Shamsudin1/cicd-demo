@@ -1,0 +1,5 @@
+if(EXISTS "/Users/shamsudin1/ci-cd-demo/build/tests_e3b0c442_tests.cmake")
+  include("/Users/shamsudin1/ci-cd-demo/build/tests_e3b0c442_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()
