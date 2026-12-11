@@ -1,4 +1,4 @@
-#include "mathlib.h"
+#include "../include/mathlib.h"
 #include <stdexcept>
 
 namespace mathlib {

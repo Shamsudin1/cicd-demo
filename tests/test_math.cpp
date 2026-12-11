@@ -1,5 +1,5 @@
 #include <gtest/gtest.h>
-#include "mathlib.h"
+#include "../include/mathlib.h"
 
 TEST(MathTest, Add) {
     EXPECT_EQ(mathlib::add(2, 3), 5);
